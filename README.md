@@ -1,6 +1,7 @@
 High Fidelity (hifi) is an early-stage technology lab experimenting with Virtual Worlds and VR. 
 
-Begin:  panoplía, combining pan- ("all") and hopla ("arms" or "armor") an impressive light arm her bare her3
+Begin:  panoplía, combining pan- ("all") and hopla ("arms" or "armor") an impressive light arm her bare her3:
+TEE(s): https://github.com/are-carl-edge/CommunityUS/blob/master/GoalLiRomComLWordFriendLi.md
 ```
 Gesture	Gameplay action
 👆 Swipe up	Accelerate
