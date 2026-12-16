@@ -1,5 +1,16 @@
 High Fidelity (hifi) is an early-stage technology lab experimenting with Virtual Worlds and VR. 
 
+Begin:  panoplía, combining pan- ("all") and hopla ("arms" or "armor") an impressive light arm her bare her3
+```
+Gesture	Gameplay action
+👆 Swipe up	Accelerate
+👇 Swipe down	Brake
+🧬 Shared input contract (sole only)
+```
+https://github.com/are-carl-edge/CommunityUS/blob/master/%F0%9F%8E%AC%20Making%20Clips/FourthCoffee/RayLibE.md
+https://github.com/are-carl-edge/CommunityUS/blob/master/%F0%9F%8E%AC%20Making%20Clips/Train/bugfishhh/h.go.md
+https://github.com/are-carl-edge/CommunityUS/blob/master/%F0%9F%8E%AC%20Making%20Clips/ReadMe.md
+https://github.com/are-carl-edge/CommunityUS/blob/master/%F0%9F%8E%AC%20Making%20Clips/2208.dia.liI
 Updating to include and then work out as lib with seperate SDK:
 ```
 **Echad Game Engine 4.0**
